@@ -1,0 +1,5 @@
+build/
+cmake-build-*/
+.clangd
+.cache/
+compile_commands.json
